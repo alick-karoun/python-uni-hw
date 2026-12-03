@@ -1,0 +1,10 @@
+#Creates list of dicts using loop
+
+students = ["Hermoine", "Harry","Ron"]
+
+gryffindors = [{"name": student, "house": "Gryffindor"} for student in students]
+
+print(gryffindors)
+
+gryffindorz = {student: "Gryffindor" for student in students} # dictionary comprehension
+print(gryffindorz)

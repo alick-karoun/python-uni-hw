@@ -1,0 +1,13 @@
+# Iterates over a list by index
+# so we use enumerate instead of len and range
+students=["Hermoine", "Harry", "Ron"]
+
+for i, student in enumerate (students):
+    print(i+1, student)
+
+#Pairs two lists by index
+names=["Hermoine", "Harry", "Ron"]
+houses= ["Gryffindor", "Gryffindor", "Gryffindor"]
+
+for i in range(len(names)):
+    print(names[i], "-", houses[i])
