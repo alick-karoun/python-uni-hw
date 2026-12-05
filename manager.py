@@ -3,15 +3,16 @@ class Employee:
         self.name=name
         self.salary=salary
     def to_dict(self):
-        return {"name": ... , "salary" : ... }
+        return {"name": self.name , "salary" : ... }
 
 class Manager(Employee):
     def __init__(self, name,salary, bonus):
-        super().__init__(name)
-        super().__init__(salary)
+        super().__init__(name, salary)
         self.bonus=bonus
-    
-    data=super().to_dict(["bonus"]== ...)
+    def to_dict(self):
+        data=super().to_dict()
+        data["bonus"] = self.bonus
+        return data
 
 m=Manager("Dana", 6000, 1200)
-m.to_dict()
+print(m.to_dict())
