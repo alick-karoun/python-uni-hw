@@ -73,3 +73,6 @@ while True:
     elif user == "rock" and computer == "scissors":
         print("computer wins")
 
+#problem9
+nm=int(input("Enter ur numbers"))
+mean=nm/nm.length
